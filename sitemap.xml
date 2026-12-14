@@ -2,44 +2,56 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://letsautomate.it/article/</loc>
-    <lastmod>2026-11-10T11:00:00-06:00</lastmod>
+    <loc>https://letsautomate.it/tags/a2a/</loc>
+    <lastmod>2026-12-14T12:00:00-06:00</lastmod>
   </url><url>
-    <loc>https://letsautomate.it/tags/artificial-intelligence/</loc>
-    <lastmod>2026-11-10T11:00:00-06:00</lastmod>
+    <loc>https://letsautomate.it/tags/agent/</loc>
+    <lastmod>2026-12-14T12:00:00-06:00</lastmod>
+  </url><url>
+    <loc>https://letsautomate.it/tags/aip/</loc>
+    <lastmod>2026-12-14T12:00:00-06:00</lastmod>
+  </url><url>
+    <loc>https://letsautomate.it/tags/api/</loc>
+    <lastmod>2026-12-14T12:00:00-06:00</lastmod>
+  </url><url>
+    <loc>https://letsautomate.it/tags/architecture/</loc>
+    <lastmod>2026-12-14T12:00:00-06:00</lastmod>
+  </url><url>
+    <loc>https://letsautomate.it/article/</loc>
+    <lastmod>2026-12-14T12:00:00-06:00</lastmod>
   </url><url>
     <loc>https://letsautomate.it/author/</loc>
-    <lastmod>2026-11-10T11:00:00-06:00</lastmod>
-  </url><url>
-    <loc>https://letsautomate.it/article/beyond-the-prompt-infrastructure-costs-of-scraping/</loc>
-    <lastmod>2026-11-10T11:00:00-06:00</lastmod>
+    <lastmod>2026-12-14T12:00:00-06:00</lastmod>
   </url><url>
     <loc>https://letsautomate.it/categories/</loc>
-    <lastmod>2026-11-10T11:00:00-06:00</lastmod>
+    <lastmod>2026-12-14T12:00:00-06:00</lastmod>
   </url><url>
-    <loc>https://letsautomate.it/tags/digital-commons/</loc>
-    <lastmod>2026-11-10T11:00:00-06:00</lastmod>
+    <loc>https://letsautomate.it/article/from-apis-to-intents/</loc>
+    <lastmod>2026-12-14T12:00:00-06:00</lastmod>
   </url><url>
-    <loc>https://letsautomate.it/categories/infrastructure/</loc>
-    <lastmod>2026-11-10T11:00:00-06:00</lastmod>
+    <loc>https://letsautomate.it/tags/future/</loc>
+    <lastmod>2026-12-14T12:00:00-06:00</lastmod>
   </url><url>
-    <loc>https://letsautomate.it/tags/infrastructure/</loc>
-    <lastmod>2026-11-10T11:00:00-06:00</lastmod>
+    <loc>https://letsautomate.it/tags/intent/</loc>
+    <lastmod>2026-12-14T12:00:00-06:00</lastmod>
   </url><url>
     <loc>https://letsautomate.it/author/josh-rickard/</loc>
-    <lastmod>2026-11-10T11:00:00-06:00</lastmod>
+    <lastmod>2026-12-14T12:00:00-06:00</lastmod>
   </url><url>
     <loc>https://letsautomate.it/</loc>
-    <lastmod>2026-11-10T11:00:00-06:00</lastmod>
+    <lastmod>2026-12-14T12:00:00-06:00</lastmod>
   </url><url>
-    <loc>https://letsautomate.it/tags/scraping/</loc>
-    <lastmod>2026-11-10T11:00:00-06:00</lastmod>
+    <loc>https://letsautomate.it/categories/llm/</loc>
+    <lastmod>2026-12-14T12:00:00-06:00</lastmod>
+  </url><url>
+    <loc>https://letsautomate.it/tags/llm/</loc>
+    <lastmod>2026-12-14T12:00:00-06:00</lastmod>
+  </url><url>
+    <loc>https://letsautomate.it/tags/mcp/</loc>
+    <lastmod>2026-12-14T12:00:00-06:00</lastmod>
   </url><url>
     <loc>https://letsautomate.it/tags/</loc>
-    <lastmod>2026-11-10T11:00:00-06:00</lastmod>
-  </url><url>
-    <loc>https://letsautomate.it/categories/technology/</loc>
-    <lastmod>2026-11-10T11:00:00-06:00</lastmod>
+    <lastmod>2026-12-14T12:00:00-06:00</lastmod>
   </url><url>
     <loc>https://letsautomate.it/tags/automation/</loc>
     <lastmod>2026-10-29T12:00:00-05:00</lastmod>
@@ -131,12 +143,6 @@
     <loc>https://letsautomate.it/tags/generative-ai/</loc>
     <lastmod>2026-06-29T00:00:00-06:00</lastmod>
   </url><url>
-    <loc>https://letsautomate.it/categories/llm/</loc>
-    <lastmod>2026-06-29T00:00:00-06:00</lastmod>
-  </url><url>
-    <loc>https://letsautomate.it/tags/llm/</loc>
-    <lastmod>2026-06-29T00:00:00-06:00</lastmod>
-  </url><url>
     <loc>https://letsautomate.it/tags/policy/</loc>
     <lastmod>2026-06-29T00:00:00-06:00</lastmod>
   </url><url>
@@ -149,16 +155,7 @@
     <loc>https://letsautomate.it/page/papers/</loc>
     <lastmod>2026-04-23T21:47:39-04:00</lastmod>
   </url><url>
-    <loc>https://letsautomate.it/tags/agent/</loc>
-    <lastmod>2026-04-13T23:08:02-04:00</lastmod>
-  </url><url>
     <loc>https://letsautomate.it/tags/agentic-web/</loc>
-    <lastmod>2026-04-13T23:08:02-04:00</lastmod>
-  </url><url>
-    <loc>https://letsautomate.it/tags/aip/</loc>
-    <lastmod>2026-04-13T23:08:02-04:00</lastmod>
-  </url><url>
-    <loc>https://letsautomate.it/tags/future/</loc>
     <lastmod>2026-04-13T23:08:02-04:00</lastmod>
   </url><url>
     <loc>https://letsautomate.it/tags/identity/</loc>
@@ -214,9 +211,6 @@
   </url><url>
     <loc>https://letsautomate.it/article/understanding-python-part-2-running-code/</loc>
     <lastmod>2022-07-14T12:45:00-04:00</lastmod>
-  </url><url>
-    <loc>https://letsautomate.it/tags/api/</loc>
-    <lastmod>2022-06-21T12:45:00-04:00</lastmod>
   </url><url>
     <loc>https://letsautomate.it/categories/dfir/</loc>
     <lastmod>2022-06-21T12:45:00-04:00</lastmod>
