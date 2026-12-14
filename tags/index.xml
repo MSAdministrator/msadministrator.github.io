@@ -10,9 +10,72 @@
 		
 		
 		
-			<lastBuildDate>Tue, 10 Nov 2026 11:00:00 -0600</lastBuildDate>
+			<lastBuildDate>Mon, 14 Dec 2026 12:00:00 -0600</lastBuildDate>
 		
 			<atom:link href="https://letsautomate.it/tags/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>A2a</title>
+				<link>https://letsautomate.it/tags/a2a/</link>
+				<pubDate>Mon, 14 Dec 2026 12:00:00 -0600</pubDate>
+				<guid>https://letsautomate.it/tags/a2a/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Agent</title>
+				<link>https://letsautomate.it/tags/agent/</link>
+				<pubDate>Mon, 14 Dec 2026 12:00:00 -0600</pubDate>
+				<guid>https://letsautomate.it/tags/agent/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Aip</title>
+				<link>https://letsautomate.it/tags/aip/</link>
+				<pubDate>Mon, 14 Dec 2026 12:00:00 -0600</pubDate>
+				<guid>https://letsautomate.it/tags/aip/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Api</title>
+				<link>https://letsautomate.it/tags/api/</link>
+				<pubDate>Mon, 14 Dec 2026 12:00:00 -0600</pubDate>
+				<guid>https://letsautomate.it/tags/api/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Architecture</title>
+				<link>https://letsautomate.it/tags/architecture/</link>
+				<pubDate>Mon, 14 Dec 2026 12:00:00 -0600</pubDate>
+				<guid>https://letsautomate.it/tags/architecture/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Future</title>
+				<link>https://letsautomate.it/tags/future/</link>
+				<pubDate>Mon, 14 Dec 2026 12:00:00 -0600</pubDate>
+				<guid>https://letsautomate.it/tags/future/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Intent</title>
+				<link>https://letsautomate.it/tags/intent/</link>
+				<pubDate>Mon, 14 Dec 2026 12:00:00 -0600</pubDate>
+				<guid>https://letsautomate.it/tags/intent/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Llm</title>
+				<link>https://letsautomate.it/tags/llm/</link>
+				<pubDate>Mon, 14 Dec 2026 12:00:00 -0600</pubDate>
+				<guid>https://letsautomate.it/tags/llm/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Mcp</title>
+				<link>https://letsautomate.it/tags/mcp/</link>
+				<pubDate>Mon, 14 Dec 2026 12:00:00 -0600</pubDate>
+				<guid>https://letsautomate.it/tags/mcp/</guid>
+				<description></description>
+			</item>
 			<item>
 				<title>Artificial-Intelligence</title>
 				<link>https://letsautomate.it/tags/artificial-intelligence/</link>
@@ -196,13 +259,6 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Llm</title>
-				<link>https://letsautomate.it/tags/llm/</link>
-				<pubDate>Mon, 29 Jun 2026 00:00:00 -0600</pubDate>
-				<guid>https://letsautomate.it/tags/llm/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>Policy</title>
 				<link>https://letsautomate.it/tags/policy/</link>
 				<pubDate>Mon, 29 Jun 2026 00:00:00 -0600</pubDate>
@@ -217,31 +273,10 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Agent</title>
-				<link>https://letsautomate.it/tags/agent/</link>
-				<pubDate>Mon, 13 Apr 2026 23:08:02 -0400</pubDate>
-				<guid>https://letsautomate.it/tags/agent/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>Agentic-Web</title>
 				<link>https://letsautomate.it/tags/agentic-web/</link>
 				<pubDate>Mon, 13 Apr 2026 23:08:02 -0400</pubDate>
 				<guid>https://letsautomate.it/tags/agentic-web/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Aip</title>
-				<link>https://letsautomate.it/tags/aip/</link>
-				<pubDate>Mon, 13 Apr 2026 23:08:02 -0400</pubDate>
-				<guid>https://letsautomate.it/tags/aip/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Future</title>
-				<link>https://letsautomate.it/tags/future/</link>
-				<pubDate>Mon, 13 Apr 2026 23:08:02 -0400</pubDate>
-				<guid>https://letsautomate.it/tags/future/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -305,13 +340,6 @@
 				<link>https://letsautomate.it/tags/basics/</link>
 				<pubDate>Thu, 14 Jul 2022 12:45:00 -0400</pubDate>
 				<guid>https://letsautomate.it/tags/basics/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Api</title>
-				<link>https://letsautomate.it/tags/api/</link>
-				<pubDate>Tue, 21 Jun 2022 12:45:00 -0400</pubDate>
-				<guid>https://letsautomate.it/tags/api/</guid>
 				<description></description>
 			</item>
 			<item>
