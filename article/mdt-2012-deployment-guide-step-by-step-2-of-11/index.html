@@ -9,9 +9,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="siteBaseUrl" content="https://letsautomate.it/">
     <meta name="author" content="Josh Rickard">
-    <meta name="description" content="Lets Automate It">
+    <meta name="description" content="2.1 Creating an MDT Deployment Share An MDT Deployment Share is the specific deployment environment which will be used for OS deployment. The share contains …">
     <meta name="keywords" content="blog,powershell,security,pwsh,python,active,directory,grouppolicy,windows,microsoft">
-    <meta name="generator" content="Hugo 0.171.0">
+    <meta name="generator" content="Hugo 0.173.2">
     <title>
         
            
@@ -20,7 +20,7 @@
         
     </title>
     <meta itemprop="name" content="Mdt 2012 Deployment Guide Step by Step 2 of 11">
-    <meta itemprop="description" content="Mdt 2012 Deployment Guide Step by Step 2 of 11 - Lets Automate It">
+    <meta itemprop="description" content="2.1 Creating an MDT Deployment Share An MDT Deployment Share is the specific deployment environment which will be used for OS deployment. The share contains …">
     <meta property="og:site_name" content="Lets Automate It">
 
     <meta property="og:url" content="https://letsautomate.it/article/mdt-2012-deployment-guide-step-by-step-2-of-11/">
@@ -51,14 +51,24 @@
 
 
 
-    
-    <link id="theme-css" rel="stylesheet" href="https://letsautomate.it/theme.min.9c34ee9f6285c9d7df5ea025f5f6112d31bb6e1fe32e6cc7ecdbde4998c24c54.css" integrity="sha256-nDTun2KFydffXqAl9fYRLTG7bh/jLmzH7NveSZjCTFQ=" media="screen" crossorigin="anonymous">
-
-
 
     
+    <link rel="stylesheet" href="https://letsautomate.it/theme.min.9c34ee9f6285c9d7df5ea025f5f6112d31bb6e1fe32e6cc7ecdbde4998c24c54.css" integrity="sha256-nDTun2KFydffXqAl9fYRLTG7bh/jLmzH7NveSZjCTFQ=" media="screen" crossorigin="anonymous">
 
 
+
+    
+    <link rel="stylesheet" href="https://letsautomate.it/css/books.css">
+    
+
+
+
+    
+        
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:image" content="https://letsautomate.it/images/default.jpg">
+	<meta name="twitter:title" content="Mdt 2012 Deployment Guide Step by Step 2 of 11">
+	<meta name="twitter:description" content="2.1 Creating an MDT Deployment Share An MDT Deployment Share is the specific deployment environment which will be used for OS deployment. The share contains all elements of the deployment including drivers, applications, OS images etc. Log on to the MDT server and open the “Deployment Workbench” Right-click on “Deployment Shares” in the left pane of the workbench and select New Deployment Share In the New Deployment Share Wizard, choose a location for the new share. Once you’ve selected a folder, click Next Give the share a name – the name used previously should be fine. Click Next Enter a descriptive name for the share (“NewCustomer Deployment Share” for instance) and click Next Uncheck the next three options - Allow Image Capture, Allow Admin Password and Allow Product Key – click Next after each The Summary screen should look similar to the one below. Click Next Wait while the deployment share is created. Once this is done, a Confirmation screen will be shown. Ensure no errors appear. Click Finish">
 
     
 
@@ -90,12 +100,45 @@
         text-decoration: underline;
     }
 
-     
-    nav .search-container {
+    #site-navigation.permanentTopNav {
+        display: block;
+    }
+
+    #site-navigation.permanentTopNav.sticky {
+        position: sticky;
+        top: 0;
+    }
+
+    #site-navigation > .container:first-child {
+        padding: 0.25em 0.75em;
+    }
+
+    #site-navigation .topnav {
+        flex-direction: row;
+        justify-content: center;
+        width: 100%;
+        margin: 0;
+    }
+
+    #site-navigation .topnav li {
+        width: auto;
+    }
+
+    #site-navigation .topnav li a {
+        padding: 0.65em 0.85em;
+        white-space: nowrap;
+    }
+
+    #site-navigation .search-container {
         padding: 0.75rem 1rem;
         border-top: 1px solid rgba(255,255,255,0.1);
         width: 100%;
+        min-height: 0;
         box-sizing: border-box;
+    }
+
+    #site-navigation .search-container:has(#pagefind-topnav-search:empty) {
+        display: none;
     }
 
     #pagefind-topnav-search {
@@ -156,10 +199,7 @@
 <body class="bilberry-hugo-theme">
     
 
-    <div data-pagefind-ignore>
-        
-    <nav>
-
+    <nav id="site-navigation" aria-label="Main" data-pagefind-ignore class="permanentTopNav sticky">
     <div class="container">
         <ul class="topnav">
             
@@ -170,7 +210,7 @@
             
                 
                 
-                    <li><a href="/page/press/">Press</a></li>
+                    <li><a href="/books/">Books</a></li>
                 
             
                 
@@ -188,6 +228,11 @@
                     <li><a href="/page/presentations/">Presentations</a></li>
                 
             
+                
+                
+                    <li><a href="/page/press/">Press</a></li>
+                
+            
         </ul>
     </div>
     
@@ -196,9 +241,8 @@
     </div>
 </nav>
 
-        
-    <header>
-
+    <div data-pagefind-ignore>
+        <header>
     <a id="back-to-top-button">
         <i class="fas fa-angle-up"></i>
     </a>
@@ -230,11 +274,6 @@
        </div>
 
         
-            <div class="toggler">
-        
-                <i class="fa fa-bars" aria-hidden="true"></i>
-            </div>
-    </div>
     </div>
 </header>
 
@@ -592,6 +631,8 @@ An MDT Deployment Share is the specific deployment environment which will be use
         }
     });
 </script>
+
+
 
 </body>
 

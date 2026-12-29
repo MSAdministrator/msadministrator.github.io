@@ -9,9 +9,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="siteBaseUrl" content="https://letsautomate.it/">
     <meta name="author" content="Josh Rickard">
-    <meta name="description" content="Lets Automate It">
+    <meta name="description" content="Below is a list of published (or draft) research papers. This will be continually updated moving forward:
+Beyond the Prompt: The Social Costs of Generative …">
     <meta name="keywords" content="blog,powershell,security,pwsh,python,active,directory,grouppolicy,windows,microsoft">
-    <meta name="generator" content="Hugo 0.171.0">
+    <meta name="generator" content="Hugo 0.173.2">
     <title>
         
            
@@ -20,14 +21,15 @@
         
     </title>
     <meta itemprop="name" content="Papers">
-    <meta itemprop="description" content="Papers - Lets Automate It">
+    <meta itemprop="description" content="Below is a list of published (or draft) research papers. This will be continually updated moving forward:
+Beyond the Prompt: The Social Costs of Generative …">
     <meta property="og:site_name" content="Lets Automate It">
 
     <meta property="og:url" content="https://letsautomate.it/page/papers/">
 	<meta property="og:site_name" content="Lets Automate It">
 	<meta property="og:title" content="Papers">
 	<meta property="og:description" content="Below is a list of published (or draft) research papers. This will be continually updated moving forward:
-Beyond the Prompt: The Social Costs of Generative Artificial Intelligence — published in the Business, Entrepreneurship &amp; Tax Law Review, Vol. 10, Iss. 1 (2026)">
+Beyond the Prompt: The Social Costs of Generative Artificial Intelligence — published in the Business, Entrepreneurship &amp; Tax Law Review, Vol. 10, Iss. 1 (2026) Official journal publication SSRN preprint (DOI: 10.2139/ssrn.7124738) ResearchGate journal record and preprint record — alternate records of the same work University of Missouri BETR 2026 Symposium — presented with J. Scott Christianson on April 15, 2026 AI and The Law — related newsletter by co-author J. Scott Christianson, March 18, 2026 Journal readership recognition — ranked second on the journal’s list of ten most popular papers, based on average daily full-text downloads since posting, in the August 10, 2026 snapshot.">
 	<meta property="og:locale" content="en_us">
 	<meta property="og:type" content="article">
 		<meta property="article:section" content="page">
@@ -51,14 +53,25 @@ Beyond the Prompt: The Social Costs of Generative Artificial Intelligence — pu
 
 
 
-    
-    <link id="theme-css" rel="stylesheet" href="https://letsautomate.it/theme.min.9c34ee9f6285c9d7df5ea025f5f6112d31bb6e1fe32e6cc7ecdbde4998c24c54.css" integrity="sha256-nDTun2KFydffXqAl9fYRLTG7bh/jLmzH7NveSZjCTFQ=" media="screen" crossorigin="anonymous">
-
-
 
     
+    <link rel="stylesheet" href="https://letsautomate.it/theme.min.9c34ee9f6285c9d7df5ea025f5f6112d31bb6e1fe32e6cc7ecdbde4998c24c54.css" integrity="sha256-nDTun2KFydffXqAl9fYRLTG7bh/jLmzH7NveSZjCTFQ=" media="screen" crossorigin="anonymous">
 
 
+
+    
+    <link rel="stylesheet" href="https://letsautomate.it/css/books.css">
+    
+
+
+
+    
+        
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:image" content="https://letsautomate.it/images/default.jpg">
+	<meta name="twitter:title" content="Papers">
+	<meta name="twitter:description" content="Below is a list of published (or draft) research papers. This will be continually updated moving forward:
+Beyond the Prompt: The Social Costs of Generative Artificial Intelligence — published in the Business, Entrepreneurship &amp; Tax Law Review, Vol. 10, Iss. 1 (2026) Official journal publication SSRN preprint (DOI: 10.2139/ssrn.7124738) ResearchGate journal record and preprint record — alternate records of the same work University of Missouri BETR 2026 Symposium — presented with J. Scott Christianson on April 15, 2026 AI and The Law — related newsletter by co-author J. Scott Christianson, March 18, 2026 Journal readership recognition — ranked second on the journal’s list of ten most popular papers, based on average daily full-text downloads since posting, in the August 10, 2026 snapshot.">
 
     
 
@@ -90,12 +103,45 @@ Beyond the Prompt: The Social Costs of Generative Artificial Intelligence — pu
         text-decoration: underline;
     }
 
-     
-    nav .search-container {
+    #site-navigation.permanentTopNav {
+        display: block;
+    }
+
+    #site-navigation.permanentTopNav.sticky {
+        position: sticky;
+        top: 0;
+    }
+
+    #site-navigation > .container:first-child {
+        padding: 0.25em 0.75em;
+    }
+
+    #site-navigation .topnav {
+        flex-direction: row;
+        justify-content: center;
+        width: 100%;
+        margin: 0;
+    }
+
+    #site-navigation .topnav li {
+        width: auto;
+    }
+
+    #site-navigation .topnav li a {
+        padding: 0.65em 0.85em;
+        white-space: nowrap;
+    }
+
+    #site-navigation .search-container {
         padding: 0.75rem 1rem;
         border-top: 1px solid rgba(255,255,255,0.1);
         width: 100%;
+        min-height: 0;
         box-sizing: border-box;
+    }
+
+    #site-navigation .search-container:has(#pagefind-topnav-search:empty) {
+        display: none;
     }
 
     #pagefind-topnav-search {
@@ -156,10 +202,7 @@ Beyond the Prompt: The Social Costs of Generative Artificial Intelligence — pu
 <body class="bilberry-hugo-theme">
     
 
-    <div data-pagefind-ignore>
-        
-    <nav>
-
+    <nav id="site-navigation" aria-label="Main" data-pagefind-ignore class="permanentTopNav sticky">
     <div class="container">
         <ul class="topnav">
             
@@ -170,7 +213,7 @@ Beyond the Prompt: The Social Costs of Generative Artificial Intelligence — pu
             
                 
                 
-                    <li><a href="/page/press/">Press</a></li>
+                    <li><a href="/books/">Books</a></li>
                 
             
                 
@@ -188,6 +231,11 @@ Beyond the Prompt: The Social Costs of Generative Artificial Intelligence — pu
                     <li><a href="/page/presentations/">Presentations</a></li>
                 
             
+                
+                
+                    <li><a href="/page/press/">Press</a></li>
+                
+            
         </ul>
     </div>
     
@@ -196,9 +244,8 @@ Beyond the Prompt: The Social Costs of Generative Artificial Intelligence — pu
     </div>
 </nav>
 
-        
-    <header>
-
+    <div data-pagefind-ignore>
+        <header>
     <a id="back-to-top-button">
         <i class="fas fa-angle-up"></i>
     </a>
@@ -230,11 +277,6 @@ Beyond the Prompt: The Social Costs of Generative Artificial Intelligence — pu
        </div>
 
         
-            <div class="toggler">
-        
-                <i class="fa fa-bars" aria-hidden="true"></i>
-            </div>
-    </div>
     </div>
 </header>
 
@@ -279,7 +321,16 @@ Beyond the Prompt: The Social Costs of Generative Artificial Intelligence — pu
 
         <p>Below is a list of published (or draft) research papers. This will be continually updated moving forward:</p>
 <ul>
-<li><a href="/data/Beyond-the-Prompt-Social-Costs-of-Generative-AI.pdf">Beyond the Prompt: The Social Costs of Generative Artificial Intelligence</a> — <em>published in the Business, Entrepreneurship &amp; Tax Law Review, Vol. 10, Iss. 1 (2026)</em></li>
+<li><a href="/data/Beyond-the-Prompt-Social-Costs-of-Generative-AI.pdf">Beyond the Prompt: The Social Costs of Generative Artificial Intelligence</a> — <em>published in the Business, Entrepreneurship &amp; Tax Law Review, Vol. 10, Iss. 1 (2026)</em>
+<ul>
+<li><a href="https://scholarship.law.missouri.edu/betr/vol10/iss1/4/">Official journal publication</a></li>
+<li><a href="https://doi.org/10.2139/ssrn.7124738">SSRN preprint (DOI: 10.2139/ssrn.7124738)</a></li>
+<li><a href="https://www.researchgate.net/publication/410043379_Beyond_the_Prompt_The_Social_Costs_of_Generative_Artificial_Intelligence">ResearchGate journal record</a> and <a href="https://www.researchgate.net/publication/410957592_Beyond_the_Prompt_The_Social_Costs_of_Generative_Artificial_Intelligence">preprint record</a> — alternate records of the same work</li>
+<li><a href="https://betr.missouri.edu/symposia/">University of Missouri BETR 2026 Symposium</a> — presented with J. Scott Christianson on April 15, 2026</li>
+<li><a href="https://profc.substack.com/p/ai-and-the-law">AI and The Law</a> — related newsletter by co-author J. Scott Christianson, March 18, 2026</li>
+<li><a href="https://scholarship.law.missouri.edu/betr/topdownloads.html">Journal readership recognition</a> — ranked second on the journal&rsquo;s list of ten most popular papers, based on average daily full-text downloads since posting, in the August 10, 2026 snapshot.</li>
+</ul>
+</li>
 </ul>
 
     
@@ -528,6 +579,8 @@ Beyond the Prompt: The Social Costs of Generative Artificial Intelligence — pu
         }
     });
 </script>
+
+
 
 </body>
 

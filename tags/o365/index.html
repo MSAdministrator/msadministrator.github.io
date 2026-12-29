@@ -9,9 +9,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="siteBaseUrl" content="https://letsautomate.it/">
     <meta name="author" content="Josh Rickard">
-    <meta name="description" content="Lets Automate It">
+    <meta name="description" content="Josh Rickard writes about security engineering, threat detection, automation, and AI, and creates practical notebooks for everyday use.">
     <meta name="keywords" content="blog,powershell,security,pwsh,python,active,directory,grouppolicy,windows,microsoft">
-    <meta name="generator" content="Hugo 0.171.0">
+    <meta name="generator" content="Hugo 0.173.2">
     <title>
         
            
@@ -20,13 +20,13 @@
         
     </title>
     <meta itemprop="name" content="O365">
-    <meta itemprop="description" content="O365 - Lets Automate It">
+    <meta itemprop="description" content="Josh Rickard writes about security engineering, threat detection, automation, and AI, and creates practical notebooks for everyday use.">
     <meta property="og:site_name" content="Lets Automate It">
 
     <meta property="og:url" content="https://letsautomate.it/tags/o365/">
 	<meta property="og:site_name" content="Lets Automate It">
 	<meta property="og:title" content="O365">
-	<meta property="og:description" content="Lets Automate It">
+	<meta property="og:description" content="Josh Rickard writes about security engineering, threat detection, automation, and AI, and creates practical notebooks for everyday use.">
 	<meta property="og:locale" content="en_us">
 	<meta property="og:type" content="website">
 		<meta property="og:image" content="https://letsautomate.it/images/default.jpg">
@@ -50,14 +50,24 @@
 
 
 
-    
-    <link id="theme-css" rel="stylesheet" href="https://letsautomate.it/theme.min.9c34ee9f6285c9d7df5ea025f5f6112d31bb6e1fe32e6cc7ecdbde4998c24c54.css" integrity="sha256-nDTun2KFydffXqAl9fYRLTG7bh/jLmzH7NveSZjCTFQ=" media="screen" crossorigin="anonymous">
-
-
 
     
+    <link rel="stylesheet" href="https://letsautomate.it/theme.min.9c34ee9f6285c9d7df5ea025f5f6112d31bb6e1fe32e6cc7ecdbde4998c24c54.css" integrity="sha256-nDTun2KFydffXqAl9fYRLTG7bh/jLmzH7NveSZjCTFQ=" media="screen" crossorigin="anonymous">
 
 
+
+    
+    <link rel="stylesheet" href="https://letsautomate.it/css/books.css">
+    
+
+
+
+    
+        
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:image" content="https://letsautomate.it/images/default.jpg">
+	<meta name="twitter:title" content="O365">
+	<meta name="twitter:description" content="Josh Rickard writes about security engineering, threat detection, automation, and AI, and creates practical notebooks for everyday use.">
 
     
 
@@ -89,12 +99,45 @@
         text-decoration: underline;
     }
 
-     
-    nav .search-container {
+    #site-navigation.permanentTopNav {
+        display: block;
+    }
+
+    #site-navigation.permanentTopNav.sticky {
+        position: sticky;
+        top: 0;
+    }
+
+    #site-navigation > .container:first-child {
+        padding: 0.25em 0.75em;
+    }
+
+    #site-navigation .topnav {
+        flex-direction: row;
+        justify-content: center;
+        width: 100%;
+        margin: 0;
+    }
+
+    #site-navigation .topnav li {
+        width: auto;
+    }
+
+    #site-navigation .topnav li a {
+        padding: 0.65em 0.85em;
+        white-space: nowrap;
+    }
+
+    #site-navigation .search-container {
         padding: 0.75rem 1rem;
         border-top: 1px solid rgba(255,255,255,0.1);
         width: 100%;
+        min-height: 0;
         box-sizing: border-box;
+    }
+
+    #site-navigation .search-container:has(#pagefind-topnav-search:empty) {
+        display: none;
     }
 
     #pagefind-topnav-search {
@@ -155,10 +198,7 @@
 <body class="bilberry-hugo-theme">
     
 
-    <div data-pagefind-ignore>
-        
-    <nav>
-
+    <nav id="site-navigation" aria-label="Main" data-pagefind-ignore class="permanentTopNav sticky">
     <div class="container">
         <ul class="topnav">
             
@@ -169,7 +209,7 @@
             
                 
                 
-                    <li><a href="/page/press/">Press</a></li>
+                    <li><a href="/books/">Books</a></li>
                 
             
                 
@@ -187,6 +227,11 @@
                     <li><a href="/page/presentations/">Presentations</a></li>
                 
             
+                
+                
+                    <li><a href="/page/press/">Press</a></li>
+                
+            
         </ul>
     </div>
     
@@ -195,9 +240,8 @@
     </div>
 </nav>
 
-        
-    <header>
-
+    <div data-pagefind-ignore>
+        <header>
     <a id="back-to-top-button">
         <i class="fas fa-angle-up"></i>
     </a>
@@ -229,11 +273,6 @@
        </div>
 
         
-            <div class="toggler">
-        
-                <i class="fa fa-bars" aria-hidden="true"></i>
-            </div>
-    </div>
     </div>
 </header>
 
@@ -577,6 +616,8 @@
         }
     });
 </script>
+
+
 
 </body>
 

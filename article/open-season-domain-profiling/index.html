@@ -9,9 +9,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="siteBaseUrl" content="https://letsautomate.it/">
     <meta name="author" content="Josh Rickard">
-    <meta name="description" content="Lets Automate It">
+    <meta name="description" content="This post was also published in The Thor Collective’s Dispatch.
+I hope you enjoyed the last post about CZDS, but I wanted to write another one explicitly …">
     <meta name="keywords" content="blog,powershell,security,pwsh,python,active,directory,grouppolicy,windows,microsoft">
-    <meta name="generator" content="Hugo 0.171.0">
+    <meta name="generator" content="Hugo 0.173.2">
     <title>
         
            
@@ -20,13 +21,15 @@
         
     </title>
     <meta itemprop="name" content="Open Season: Domain Profiling">
-    <meta itemprop="description" content="Open Season: Domain Profiling - Lets Automate It">
+    <meta itemprop="description" content="This post was also published in The Thor Collective’s Dispatch.
+I hope you enjoyed the last post about CZDS, but I wanted to write another one explicitly …">
     <meta property="og:site_name" content="Lets Automate It">
 
     <meta property="og:url" content="https://letsautomate.it/article/open-season-domain-profiling/">
 	<meta property="og:site_name" content="Lets Automate It">
 	<meta property="og:title" content="Open Season: Domain Profiling">
-	<meta property="og:description" content="I hope you enjoyed the last post about CZDS, but I wanted to write another one explicitly related to my experience and how you can profile a domain address.
+	<meta property="og:description" content="This post was also published in The Thor Collective’s Dispatch.
+I hope you enjoyed the last post about CZDS, but I wanted to write another one explicitly related to my experience and how you can profile a domain address.
 All of this derived from a tool I wrote called domain-profiler (and the other blog gave me an itch).
 So here we go, let’s talk about how you can approach profiling a domain.
 What Is a Domain? To start, let’s just set an example. I’ll use my blog letsautomate.it in this post since it is the most apt to this situation.">
@@ -57,14 +60,28 @@ What Is a Domain? To start, let’s just set an example. I’ll use my blog lets
 
 
 
-    
-    <link id="theme-css" rel="stylesheet" href="https://letsautomate.it/theme.min.9c34ee9f6285c9d7df5ea025f5f6112d31bb6e1fe32e6cc7ecdbde4998c24c54.css" integrity="sha256-nDTun2KFydffXqAl9fYRLTG7bh/jLmzH7NveSZjCTFQ=" media="screen" crossorigin="anonymous">
-
-
 
     
+    <link rel="stylesheet" href="https://letsautomate.it/theme.min.9c34ee9f6285c9d7df5ea025f5f6112d31bb6e1fe32e6cc7ecdbde4998c24c54.css" integrity="sha256-nDTun2KFydffXqAl9fYRLTG7bh/jLmzH7NveSZjCTFQ=" media="screen" crossorigin="anonymous">
 
 
+
+    
+    <link rel="stylesheet" href="https://letsautomate.it/css/books.css">
+    
+
+
+
+    
+        
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:image" content="https://letsautomate.it/images/default.jpg">
+	<meta name="twitter:title" content="Open Season: Domain Profiling">
+	<meta name="twitter:description" content="This post was also published in The Thor Collective’s Dispatch.
+I hope you enjoyed the last post about CZDS, but I wanted to write another one explicitly related to my experience and how you can profile a domain address.
+All of this derived from a tool I wrote called domain-profiler (and the other blog gave me an itch).
+So here we go, let’s talk about how you can approach profiling a domain.
+What Is a Domain? To start, let’s just set an example. I’ll use my blog letsautomate.it in this post since it is the most apt to this situation.">
 
     
 
@@ -96,12 +113,45 @@ What Is a Domain? To start, let’s just set an example. I’ll use my blog lets
         text-decoration: underline;
     }
 
-     
-    nav .search-container {
+    #site-navigation.permanentTopNav {
+        display: block;
+    }
+
+    #site-navigation.permanentTopNav.sticky {
+        position: sticky;
+        top: 0;
+    }
+
+    #site-navigation > .container:first-child {
+        padding: 0.25em 0.75em;
+    }
+
+    #site-navigation .topnav {
+        flex-direction: row;
+        justify-content: center;
+        width: 100%;
+        margin: 0;
+    }
+
+    #site-navigation .topnav li {
+        width: auto;
+    }
+
+    #site-navigation .topnav li a {
+        padding: 0.65em 0.85em;
+        white-space: nowrap;
+    }
+
+    #site-navigation .search-container {
         padding: 0.75rem 1rem;
         border-top: 1px solid rgba(255,255,255,0.1);
         width: 100%;
+        min-height: 0;
         box-sizing: border-box;
+    }
+
+    #site-navigation .search-container:has(#pagefind-topnav-search:empty) {
+        display: none;
     }
 
     #pagefind-topnav-search {
@@ -162,10 +212,7 @@ What Is a Domain? To start, let’s just set an example. I’ll use my blog lets
 <body class="bilberry-hugo-theme">
     
 
-    <div data-pagefind-ignore>
-        
-    <nav>
-
+    <nav id="site-navigation" aria-label="Main" data-pagefind-ignore class="permanentTopNav sticky">
     <div class="container">
         <ul class="topnav">
             
@@ -176,7 +223,7 @@ What Is a Domain? To start, let’s just set an example. I’ll use my blog lets
             
                 
                 
-                    <li><a href="/page/press/">Press</a></li>
+                    <li><a href="/books/">Books</a></li>
                 
             
                 
@@ -194,6 +241,11 @@ What Is a Domain? To start, let’s just set an example. I’ll use my blog lets
                     <li><a href="/page/presentations/">Presentations</a></li>
                 
             
+                
+                
+                    <li><a href="/page/press/">Press</a></li>
+                
+            
         </ul>
     </div>
     
@@ -202,9 +254,8 @@ What Is a Domain? To start, let’s just set an example. I’ll use my blog lets
     </div>
 </nav>
 
-        
-    <header>
-
+    <div data-pagefind-ignore>
+        <header>
     <a id="back-to-top-button">
         <i class="fas fa-angle-up"></i>
     </a>
@@ -236,11 +287,6 @@ What Is a Domain? To start, let’s just set an example. I’ll use my blog lets
        </div>
 
         
-            <div class="toggler">
-        
-                <i class="fa fa-bars" aria-hidden="true"></i>
-            </div>
-    </div>
     </div>
 </header>
 
@@ -299,15 +345,18 @@ What Is a Domain? To start, let’s just set an example. I’ll use my blog lets
     
         
 
-        <p>I hope you enjoyed the last post about <a href="https://dispatch.thorcollective.com/p/open-season-czds">CZDS</a>, but I wanted to write another one explicitly related to my experience and how you can profile a domain address.</p>
+        <blockquote>
+<p>This post was also published in <a href="https://dispatch.thorcollective.com/p/open-season-domain-profiling">The Thor Collective&rsquo;s Dispatch</a>.</p>
+</blockquote>
+<p>I hope you enjoyed the last post about <a href="https://dispatch.thorcollective.com/p/open-season-czds">CZDS</a>, but I wanted to write another one explicitly related to my experience and how you can profile a domain address.</p>
 <p>All of this derived from a tool I wrote called <a href="https://github.com/MSAdministrator/domain-profiler">domain-profiler</a> (and the other blog gave me an itch).</p>
 <p>So here we go, let&rsquo;s talk about how you can approach profiling a domain.</p>
 <h2 id="what-is-a-domain">What Is a Domain?</h2>
 <p>To start, let&rsquo;s just set an example. I&rsquo;ll use my blog <code>letsautomate.it</code> in this post since it is the most apt to this situation.</p>
 <p>Let&rsquo;s first break down what a domain looks like using a full (typical) URL:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>https://letsautomate.it/blog-post
-</span></span><span style="display:flex;"><span>        |-------------|
-</span></span><span style="display:flex;"><span>            domain
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-text" data-lang="text"><span style="display:flex"><span>https://letsautomate.it/blog-post
+</span></span><span style="display:flex"><span>        |-------------|
+</span></span><span style="display:flex"><span>            domain
 </span></span></code></pre></div><p>If we break this down even further, we have:</p>
 <ul>
 <li>The protocol: <code>https://</code></li>
@@ -328,14 +377,14 @@ What Is a Domain? To start, let’s just set an example. I’ll use my blog lets
 <li>Query the authoritative nameserver for the desired record (often <code>A</code> or <code>AAAA</code>).</li>
 </ol>
 <p>For <code>letsautomate.it</code>, the <code>A</code> records are:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-json" data-lang="json"><span style="display:flex;"><span>{
-</span></span><span style="display:flex;"><span>  <span style="color:#f92672">&#34;A&#34;</span>: [
-</span></span><span style="display:flex;"><span>    <span style="color:#e6db74">&#34;185.199.111.153&#34;</span>,
-</span></span><span style="display:flex;"><span>    <span style="color:#e6db74">&#34;185.199.108.153&#34;</span>,
-</span></span><span style="display:flex;"><span>    <span style="color:#e6db74">&#34;185.199.109.153&#34;</span>,
-</span></span><span style="display:flex;"><span>    <span style="color:#e6db74">&#34;185.199.110.153&#34;</span>
-</span></span><span style="display:flex;"><span>  ]
-</span></span><span style="display:flex;"><span>}
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-json" data-lang="json"><span style="display:flex"><span>{
+</span></span><span style="display:flex"><span>  <span style="color:#f92672">&#34;A&#34;</span>: [
+</span></span><span style="display:flex"><span>    <span style="color:#e6db74">&#34;185.199.111.153&#34;</span>,
+</span></span><span style="display:flex"><span>    <span style="color:#e6db74">&#34;185.199.108.153&#34;</span>,
+</span></span><span style="display:flex"><span>    <span style="color:#e6db74">&#34;185.199.109.153&#34;</span>,
+</span></span><span style="display:flex"><span>    <span style="color:#e6db74">&#34;185.199.110.153&#34;</span>
+</span></span><span style="display:flex"><span>  ]
+</span></span><span style="display:flex"><span>}
 </span></span></code></pre></div><p>Those IPs are <a href="https://pages.github.com/">GitHub Pages</a> addresses. I registered the domain through <a href="https://www.godaddy.com/">GoDaddy</a>, used GoDaddy nameservers, and pointed the <code>A</code> records to GitHub.</p>
 <p>Once that was done, I updated GitHub Pages by adding a <a href="https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site"><code>CNAME</code> file</a> with <code>letsautomate.it</code>, and GitHub handled the rest.</p>
 <h2 id="domain-dns">Domain DNS</h2>
@@ -351,18 +400,18 @@ What Is a Domain? To start, let’s just set an example. I’ll use my blog lets
 <p>Registrars act as approved intermediaries between registrants and registries. They handle registration, renewal, billing, account security, and delegation changes.</p>
 <p>Because GoDaddy is also hosting DNS, I can manage records like <code>A</code>, <code>AAAA</code>, <code>CNAME</code>, <code>MX</code>, and <code>TXT</code> in one place.</p>
 <p>Delegation flow looks like this:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>letsautomate.it
-</span></span><span style="display:flex;"><span>  -&gt; .it registry delegates to configured nameservers
-</span></span><span style="display:flex;"><span>  -&gt; GoDaddy authoritative nameservers answer
-</span></span><span style="display:flex;"><span>  -&gt; A records point to GitHub Pages
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-text" data-lang="text"><span style="display:flex"><span>letsautomate.it
+</span></span><span style="display:flex"><span>  -&gt; .it registry delegates to configured nameservers
+</span></span><span style="display:flex"><span>  -&gt; GoDaddy authoritative nameservers answer
+</span></span><span style="display:flex"><span>  -&gt; A records point to GitHub Pages
 </span></span></code></pre></div><p>I could move DNS to <a href="https://www.cloudflare.com/">Cloudflare</a> or self-hosted nameservers by changing delegation at GoDaddy.</p>
 <p>On a private network, you can even use internal names such as <code>blog.josh.internal</code>:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>Your computer
-</span></span><span style="display:flex;"><span>  -&gt; Your private resolver
-</span></span><span style="display:flex;"><span>  -&gt; Your private nameserver
-</span></span><span style="display:flex;"><span>  -&gt; Your server
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-text" data-lang="text"><span style="display:flex"><span>Your computer
+</span></span><span style="display:flex"><span>  -&gt; Your private resolver
+</span></span><span style="display:flex"><span>  -&gt; Your private nameserver
+</span></span><span style="display:flex"><span>  -&gt; Your server
 </span></span></code></pre></div><p>A very local version of name resolution is also your hosts file:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>192.0.2.50 letsautomate.it
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-text" data-lang="text"><span style="display:flex"><span>192.0.2.50 letsautomate.it
 </span></span></code></pre></div><p>On the internet, that same concept happens with a lot more moving parts.</p>
 <h2 id="dns-records">DNS Records</h2>
 <p>There are many DNS record types, each with a different purpose.</p>
@@ -414,15 +463,15 @@ What Is a Domain? To start, let’s just set an example. I’ll use my blog lets
 <li><code>error</code>: validation could not be completed</li>
 </ul>
 <p>Example output shape:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-json" data-lang="json"><span style="display:flex;"><span>{
-</span></span><span style="display:flex;"><span>  <span style="color:#f92672">&#34;dnssec&#34;</span>: {
-</span></span><span style="display:flex;"><span>    <span style="color:#f92672">&#34;status&#34;</span>: <span style="color:#e6db74">&#34;secure&#34;</span>,
-</span></span><span style="display:flex;"><span>    <span style="color:#f92672">&#34;has_dnskey&#34;</span>: <span style="color:#66d9ef">true</span>,
-</span></span><span style="display:flex;"><span>    <span style="color:#f92672">&#34;ds_matches&#34;</span>: <span style="color:#66d9ef">true</span>,
-</span></span><span style="display:flex;"><span>    <span style="color:#f92672">&#34;ad_flag&#34;</span>: <span style="color:#66d9ef">true</span>,
-</span></span><span style="display:flex;"><span>    <span style="color:#f92672">&#34;algorithm_warnings&#34;</span>: []
-</span></span><span style="display:flex;"><span>  }
-</span></span><span style="display:flex;"><span>}
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-json" data-lang="json"><span style="display:flex"><span>{
+</span></span><span style="display:flex"><span>  <span style="color:#f92672">&#34;dnssec&#34;</span>: {
+</span></span><span style="display:flex"><span>    <span style="color:#f92672">&#34;status&#34;</span>: <span style="color:#e6db74">&#34;secure&#34;</span>,
+</span></span><span style="display:flex"><span>    <span style="color:#f92672">&#34;has_dnskey&#34;</span>: <span style="color:#66d9ef">true</span>,
+</span></span><span style="display:flex"><span>    <span style="color:#f92672">&#34;ds_matches&#34;</span>: <span style="color:#66d9ef">true</span>,
+</span></span><span style="display:flex"><span>    <span style="color:#f92672">&#34;ad_flag&#34;</span>: <span style="color:#66d9ef">true</span>,
+</span></span><span style="display:flex"><span>    <span style="color:#f92672">&#34;algorithm_warnings&#34;</span>: []
+</span></span><span style="display:flex"><span>  }
+</span></span><span style="display:flex"><span>}
 </span></span></code></pre></div><p>An unsigned domain is still extremely common and is not inherently malicious. A <code>bogus</code> result is often more interesting because it may indicate breakage or tampering.</p>
 <h2 id="caa">CAA</h2>
 <p>A <a href="https://datatracker.ietf.org/doc/html/rfc8659">Certification Authority Authorization (CAA)</a> record tells certificate authorities which organizations can issue TLS certificates for a domain.</p>
@@ -433,8 +482,8 @@ What Is a Domain? To start, let’s just set an example. I’ll use my blog lets
 <li><code>iodef</code>: reporting destination for policy violations</li>
 </ul>
 <p>Example:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>letsautomate.it. 3600 IN CAA 0 issue &#34;letsencrypt.org&#34;
-</span></span><span style="display:flex;"><span>letsautomate.it. 3600 IN CAA 0 issuewild &#34;;&#34;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-text" data-lang="text"><span style="display:flex"><span>letsautomate.it. 3600 IN CAA 0 issue &#34;letsencrypt.org&#34;
+</span></span><span style="display:flex"><span>letsautomate.it. 3600 IN CAA 0 issuewild &#34;;&#34;
 </span></span></code></pre></div><p>If no CAA policy exists, any publicly trusted CA may issue a cert after its normal validation process. That is not automatically vulnerable, but it does mean issuance is unrestricted.</p>
 <p>CAA can be inherited. If no record is found on the exact hostname, CAs can walk up the DNS hierarchy to find applicable policy. The profiler follows this logic and reports where effective policy came from.</p>
 <p>The tool identifies:</p>
@@ -467,7 +516,7 @@ What Is a Domain? To start, let’s just set an example. I’ll use my blog lets
 <li>MX records and recognizable providers</li>
 </ul>
 <p>Example SPF record with multiple providers:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>v=spf1 include:_spf.google.com include:mailgun.org include:spf.protection.outlook.com -all
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-text" data-lang="text"><span style="display:flex"><span>v=spf1 include:_spf.google.com include:mailgun.org include:spf.protection.outlook.com -all
 </span></span></code></pre></div><p>SPF can become complex quickly because one record can reference multiple external providers. <code>domain-profiler</code> can produce both a tree and flattened list of resulting IPs/networks, and track SPF&rsquo;s ten-lookup limit.</p>
 <p>DKIM is harder to enumerate because selectors are sender-chosen and there is no universal selector directory. The profiler checks common selectors and allows custom selector input.</p>
 <p>These records help evaluate both email-security posture and authorized sender infrastructure.</p>
@@ -482,8 +531,8 @@ What Is a Domain? To start, let’s just set an example. I’ll use my blog lets
 <li>Multi-character combinations such as <code>rn</code> appearing similar to <code>m</code></li>
 </ul>
 <p>Example comparison:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>paypal.com
-</span></span><span style="display:flex;"><span>xn--pypal-4ve.com
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-text" data-lang="text"><span style="display:flex"><span>paypal.com
+</span></span><span style="display:flex"><span>xn--pypal-4ve.com
 </span></span></code></pre></div><p>A domain can appear visually similar to <code>paypal.com</code> while containing technically different characters.</p>
 <p>The tool reports:</p>
 <ul>
@@ -517,8 +566,8 @@ What Is a Domain? To start, let’s just set an example. I’ll use my blog lets
 <p>A domain registered yesterday, similar to a known company, using unfamiliar nameservers, with a certificate issued hours ago, and hosting a cloned login page is a far stronger signal than any single indicator.</p>
 <p>This process is useful defensively too. Looking at <code>letsautomate.it</code> showed me how the domain is delegated, where hosting lives, which CA GitHub Pages uses, and which controls were configured or missing.</p>
 <p>It also led me to add CAA restrictions:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>letsautomate.it. 3600 IN CAA 0 issue &#34;letsencrypt.org&#34;
-</span></span><span style="display:flex;"><span>letsautomate.it. 3600 IN CAA 0 issuewild &#34;;&#34;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-text" data-lang="text"><span style="display:flex"><span>letsautomate.it. 3600 IN CAA 0 issue &#34;letsencrypt.org&#34;
+</span></span><span style="display:flex"><span>letsautomate.it. 3600 IN CAA 0 issuewild &#34;;&#34;
 </span></span></code></pre></div><p>That is really the point of domain profiling: not just labeling domains as &ldquo;good&rdquo; or &ldquo;bad,&rdquo; but collecting enough context to understand what a domain is, how it works, what changed, and whether its pieces make sense together.</p>
 <h2 id="conclusion">Conclusion</h2>
 <p>The internet exposes a surprising amount of domain metadata. DNS records, registration data, certificates, email policies, and infrastructure relationships are observable without direct access to backend systems.</p>
@@ -801,6 +850,8 @@ What Is a Domain? To start, let’s just set an example. I’ll use my blog lets
         }
     });
 </script>
+
+
 
 </body>
 

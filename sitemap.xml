@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://letsautomate.it/books/my-account-notebook/</loc>
+  </url><url>
+    <loc>https://letsautomate.it/books/cancer-care-notebook/</loc>
+  </url><url>
+    <loc>https://letsautomate.it/books/the-fairy-of-the-forest/</loc>
+  </url><url>
+    <loc>https://letsautomate.it/books/the-secret-of-saint-nick/</loc>
+  </url><url>
     <loc>https://letsautomate.it/tags/a2a/</loc>
     <lastmod>2026-12-14T12:00:00-06:00</lastmod>
   </url><url>
@@ -113,9 +121,6 @@
     <loc>https://letsautomate.it/tags/python/</loc>
     <lastmod>2026-09-03T00:00:00-04:00</lastmod>
   </url><url>
-    <loc>https://letsautomate.it/article/detecting-phishing-with-microsoft-email-headers/</loc>
-    <lastmod>2026-08-27T10:00:00-05:00</lastmod>
-  </url><url>
     <loc>https://letsautomate.it/categories/detection/</loc>
     <lastmod>2026-08-27T10:00:00-05:00</lastmod>
   </url><url>
@@ -158,9 +163,6 @@
     <loc>https://letsautomate.it/tags/ai/</loc>
     <lastmod>2026-06-29T00:00:00-06:00</lastmod>
   </url><url>
-    <loc>https://letsautomate.it/article/beyond-the-prompt-social-costs-of-generative-ai/</loc>
-    <lastmod>2026-06-29T00:00:00-06:00</lastmod>
-  </url><url>
     <loc>https://letsautomate.it/tags/generative-ai/</loc>
     <lastmod>2026-06-29T00:00:00-06:00</lastmod>
   </url><url>
@@ -197,9 +199,6 @@
     <loc>https://letsautomate.it/tags/cursor/</loc>
     <lastmod>2026-03-05T14:00:00-06:00</lastmod>
   </url><url>
-    <loc>https://letsautomate.it/article/how-i-use-llms-for-security-work-part-2/</loc>
-    <lastmod>2026-03-05T14:00:00-06:00</lastmod>
-  </url><url>
     <loc>https://letsautomate.it/tags/productivity/</loc>
     <lastmod>2026-03-05T14:00:00-06:00</lastmod>
   </url><url>
@@ -208,9 +207,6 @@
   </url><url>
     <loc>https://letsautomate.it/tags/threat-hunting/</loc>
     <lastmod>2026-03-05T14:00:00-06:00</lastmod>
-  </url><url>
-    <loc>https://letsautomate.it/article/how-i-use-llms-for-security-work/</loc>
-    <lastmod>2026-02-03T14:00:00-06:00</lastmod>
   </url><url>
     <loc>https://letsautomate.it/article/thoughts-about-tiktok-ban/</loc>
     <lastmod>2023-03-10T12:00:00-06:00</lastmod>
@@ -257,10 +253,10 @@
     <loc>https://letsautomate.it/categories/redcanary/</loc>
     <lastmod>2021-12-28T12:00:36-06:00</lastmod>
   </url><url>
-    <loc>https://letsautomate.it/article/atomic-red-team-testing-with-swimlane/atomic-red-team-testing-with-swimlane/</loc>
+    <loc>https://letsautomate.it/tags/atomic-red-team/</loc>
     <lastmod>2021-12-20T11:54:39-06:00</lastmod>
   </url><url>
-    <loc>https://letsautomate.it/tags/atomic-red-team/</loc>
+    <loc>https://letsautomate.it/article/atomic-red-team-testing-with-swimlane/atomic-red-team-testing-with-swimlane/</loc>
     <lastmod>2021-12-20T11:54:39-06:00</lastmod>
   </url><url>
     <loc>https://letsautomate.it/tags/soar/</loc>
@@ -739,6 +735,16 @@
   </url><url>
     <loc>https://letsautomate.it/archive/</loc>
   </url><url>
+    <loc>https://letsautomate.it/books/</loc>
+  </url><url>
+    <loc>https://letsautomate.it/resources/account-inventory/</loc>
+  </url><url>
+    <loc>https://letsautomate.it/resources/cancer-appointment-prep/</loc>
+  </url><url>
+    <loc>https://letsautomate.it/resources/</loc>
+  </url><url>
     <loc>https://letsautomate.it/series/</loc>
+  </url><url>
+    <loc>https://letsautomate.it/author/violet-rickard/</loc>
   </url>
 </urlset>

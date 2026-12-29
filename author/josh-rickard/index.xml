@@ -14,6 +14,27 @@
 		
 			<atom:link href="https://letsautomate.it/author/josh-rickard/index.xml" rel="self" type="application/rss+xml" />
 			<item>
+				<title>My Account Notebook</title>
+				<link>https://letsautomate.it/books/my-account-notebook/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://letsautomate.it/books/my-account-notebook/</guid>
+				<description>&lt;p&gt;I created this notebook for older adults and anyone who feels more at home with pen and paper. Years of working in security taught me how much we ask of people just to get back into an everyday account. I wanted somewhere to start, one account at a time.&lt;/p&gt;&#xA;&lt;h2 id=&#34;whats-inside&#34;&gt;What’s inside&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Large-print pages with room to write and an index to find an account quickly.&lt;/li&gt;&#xA;&lt;li&gt;Short reminders about scams, sign-in codes, and recovery.&lt;/li&gt;&#xA;&lt;li&gt;Help for common problems such as a lost phone or a locked account.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;look-inside&#34;&gt;Look inside&lt;/h2&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://letsautomate.it/images/books/my-account-notebook-preview.jpg&#34;&gt;Preview an account page from the paperback&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>The Cancer Care Notebook</title>
+				<link>https://letsautomate.it/books/cancer-care-notebook/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://letsautomate.it/books/cancer-care-notebook/</guid>
+				<description>&lt;p&gt;I made this notebook after helping my dad, John Rickard, through cancer care. We had appointment notes, contact numbers, and reminders in different places. I wanted one place to write down what needed to happen next and who was going to handle it.&lt;/p&gt;&#xA;&lt;h2 id=&#34;whats-inside&#34;&gt;What’s inside&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Weekly pages for appointments, transportation, and tasks.&lt;/li&gt;&#xA;&lt;li&gt;Space for care-team contacts, medication lists, and records.&lt;/li&gt;&#xA;&lt;li&gt;Follow-up pages that give each action an owner and a date.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;look-inside&#34;&gt;Look inside&lt;/h2&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://letsautomate.it/images/books/cancer-care-notebook-preview.jpg&#34;&gt;Preview a weekly planning page&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>The Secret of Saint Nick</title>
+				<link>https://letsautomate.it/books/the-secret-of-saint-nick/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://letsautomate.it/books/the-secret-of-saint-nick/</guid>
+				<description>&lt;p&gt;On a windy Christmas Eve, Santa tumbles down Ivy’s chimney. His hat is missing, his beard is slipping, and his ho-ho-ho ends with a loud &lt;em&gt;clack&lt;/em&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Ivy joins him for one more rooftop stop. When an orange slips and someone stirs upstairs, she has to think fast. It’s a Christmas read-aloud about unlikely friendship and the small things we do for one another.&lt;/p&gt;&#xA;&lt;h2 id=&#34;look-inside&#34;&gt;Look inside&lt;/h2&gt;&#xA;&lt;p&gt;&#xA;&lt;a href=&#34;https://letsautomate.it/images/books/the-secret-of-saint-nick-preview.jpg&#34; data-dimbox data-dimbox-caption=&#34;Ivy looks out a frosted window as Santa crosses snowy rooftops&#34;&gt;&#xA;  &lt;img alt=&#34;Ivy looks out a frosted window as Santa crosses snowy rooftops&#34; src=&#34;https://letsautomate.it/images/books/the-secret-of-saint-nick-preview.jpg&#34;/&gt;&#xA;&lt;/a&gt;&#xA;&lt;/p&gt;</description>
+			</item>
+			<item>
 				<title>From APIs to Intents: The End of Procedural Machine Communication</title>
 				<link>https://letsautomate.it/article/from-apis-to-intents/</link>
 				<pubDate>Mon, 14 Dec 2026 12:00:00 -0600</pubDate>
@@ -39,7 +60,7 @@
 				<link>https://letsautomate.it/article/open-season-domain-profiling/</link>
 				<pubDate>Thu, 03 Sep 2026 00:00:00 -0400</pubDate>
 				<guid>https://letsautomate.it/article/open-season-domain-profiling/</guid>
-				<description>&lt;p&gt;I hope you enjoyed the last post about &lt;a href=&#34;https://dispatch.thorcollective.com/p/open-season-czds&#34;&gt;CZDS&lt;/a&gt;, but I wanted to write another one explicitly related to my experience and how you can profile a domain address.&lt;/p&gt;&#xA;&lt;p&gt;All of this derived from a tool I wrote called &lt;a href=&#34;https://github.com/MSAdministrator/domain-profiler&#34;&gt;domain-profiler&lt;/a&gt; (and the other blog gave me an itch).&lt;/p&gt;&#xA;&lt;p&gt;So here we go, let&amp;rsquo;s talk about how you can approach profiling a domain.&lt;/p&gt;&#xA;&lt;h2 id=&#34;what-is-a-domain&#34;&gt;What Is a Domain?&lt;/h2&gt;&#xA;&lt;p&gt;To start, let&amp;rsquo;s just set an example. I&amp;rsquo;ll use my blog &lt;code&gt;letsautomate.it&lt;/code&gt; in this post since it is the most apt to this situation.&lt;/p&gt;</description>
+				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;This post was also published in &lt;a href=&#34;https://dispatch.thorcollective.com/p/open-season-domain-profiling&#34;&gt;The Thor Collective&amp;rsquo;s Dispatch&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;p&gt;I hope you enjoyed the last post about &lt;a href=&#34;https://dispatch.thorcollective.com/p/open-season-czds&#34;&gt;CZDS&lt;/a&gt;, but I wanted to write another one explicitly related to my experience and how you can profile a domain address.&lt;/p&gt;&#xA;&lt;p&gt;All of this derived from a tool I wrote called &lt;a href=&#34;https://github.com/MSAdministrator/domain-profiler&#34;&gt;domain-profiler&lt;/a&gt; (and the other blog gave me an itch).&lt;/p&gt;&#xA;&lt;p&gt;So here we go, let&amp;rsquo;s talk about how you can approach profiling a domain.&lt;/p&gt;&#xA;&lt;h2 id=&#34;what-is-a-domain&#34;&gt;What Is a Domain?&lt;/h2&gt;&#xA;&lt;p&gt;To start, let&amp;rsquo;s just set an example. I&amp;rsquo;ll use my blog &lt;code&gt;letsautomate.it&lt;/code&gt; in this post since it is the most apt to this situation.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Detecting Phishing with Microsoft Email Headers</title>

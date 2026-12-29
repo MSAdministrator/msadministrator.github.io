@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+
+
+  
+<html itemscope itemtype="https://schema.org/WebPage" class="no-js" lang="en">
+
+<head prefix="og: http://ogp.me/ns#">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="siteBaseUrl" content="https://letsautomate.it/">
+    <meta name="author" content="Josh Rickard">
+    <meta name="description" content="Children’s stories by Josh and Violet Rickard, and practical notebooks for organizing online accounts and coordinating cancer care.">
+    <meta name="keywords" content="blog,powershell,security,pwsh,python,active,directory,grouppolicy,windows,microsoft">
+    <meta name="generator" content="Hugo 0.173.2">
+    <title>
+        
+           
+               Books &vert; Lets Automate It
+           
+        
+    </title>
+    <meta itemprop="name" content="Books">
+    <meta itemprop="description" content="Children’s stories by Josh and Violet Rickard, and practical notebooks for organizing online accounts and coordinating cancer care.">
+    <meta property="og:site_name" content="Lets Automate It">
+
+    <meta property="og:url" content="https://letsautomate.it/books/">
+	<meta property="og:site_name" content="Lets Automate It">
+	<meta property="og:title" content="Books">
+	<meta property="og:description" content="Children’s stories by Josh and Violet Rickard, and practical notebooks for organizing online accounts and coordinating cancer care.">
+	<meta property="og:locale" content="en_us">
+	<meta property="og:type" content="website">
+		<meta property="og:image" content="https://letsautomate.it/images/default.jpg">
+
+
+    
+
+
+    
+
+    
+    <link rel="canonical" href="https://letsautomate.it/books/">
+    
+
+    
+
+    
+
+
+
+
+    
+    <link rel="stylesheet" href="https://letsautomate.it/theme.min.9c34ee9f6285c9d7df5ea025f5f6112d31bb6e1fe32e6cc7ecdbde4998c24c54.css" integrity="sha256-nDTun2KFydffXqAl9fYRLTG7bh/jLmzH7NveSZjCTFQ=" media="screen" crossorigin="anonymous">
+
+
+
+    
+    <link rel="stylesheet" href="https://letsautomate.it/css/books.css">
+    
+
+
+
+    
+        
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:image" content="https://letsautomate.it/images/default.jpg">
+	<meta name="twitter:title" content="Books">
+	<meta name="twitter:description" content="Children’s stories by Josh and Violet Rickard, and practical notebooks for organizing online accounts and coordinating cancer care.">
+
+    
+
+    
+<link href="/pagefind/pagefind-ui.css" rel="stylesheet">
+<style>
+     
+    .pagefind-ui {
+        --pagefind-ui-scale: 1;
+        --pagefind-ui-primary: #5c8b15;
+        --pagefind-ui-text: #393939;
+        --pagefind-ui-background: #fff;
+        --pagefind-ui-border: #eeeeee;
+        --pagefind-ui-tag: #eeeeee;
+        --pagefind-ui-border-width: 2px;
+        --pagefind-ui-border-radius: 8px;
+        --pagefind-ui-font: inherit;
+    }
+    
+    .pagefind-ui .pagefind-ui__search-input {
+        font-size: 1rem;
+    }
+    
+    .pagefind-ui .pagefind-ui__result-link {
+        color: #5c8b15;
+    }
+    
+    .pagefind-ui .pagefind-ui__result-link:hover {
+        text-decoration: underline;
+    }
+
+    #site-navigation.permanentTopNav {
+        display: block;
+    }
+
+    #site-navigation.permanentTopNav.sticky {
+        position: sticky;
+        top: 0;
+    }
+
+    #site-navigation > .container:first-child {
+        padding: 0.25em 0.75em;
+    }
+
+    #site-navigation .topnav {
+        flex-direction: row;
+        justify-content: center;
+        width: 100%;
+        margin: 0;
+    }
+
+    #site-navigation .topnav li {
+        width: auto;
+    }
+
+    #site-navigation .topnav li a {
+        padding: 0.65em 0.85em;
+        white-space: nowrap;
+    }
+
+    #site-navigation .search-container {
+        padding: 0.75rem 1rem;
+        border-top: 1px solid rgba(255,255,255,0.1);
+        width: 100%;
+        min-height: 0;
+        box-sizing: border-box;
+    }
+
+    #site-navigation .search-container:has(#pagefind-topnav-search:empty) {
+        display: none;
+    }
+
+    #pagefind-topnav-search {
+        --pagefind-ui-scale: 1;
+        --pagefind-ui-border-radius: 4px;
+        width: 100%;
+    }
+
+    #pagefind-topnav-search .pagefind-ui__form {
+        margin: 0;
+        width: 100%;
+    }
+
+    #pagefind-topnav-search .pagefind-ui__search-input {
+        padding: 0.6rem 1rem;
+        font-size: 1rem;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    #pagefind-topnav-search .pagefind-ui__search-clear {
+        padding: 0.5rem;
+    }
+
+    #pagefind-topnav-search .pagefind-ui__drawer {
+        background: #fff;
+        z-index: 1000;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        border-radius: 4px;
+        max-height: 400px;
+        overflow-y: auto;
+        max-width: 100%;
+    }
+
+    #pagefind-topnav-search .pagefind-ui__results {
+        max-width: 100%;
+    }
+
+    #pagefind-topnav-search .pagefind-ui__result {
+        max-width: 100%;
+        overflow: hidden;
+    }
+
+    #pagefind-topnav-search .pagefind-ui__result-inner {
+        max-width: 100%;
+        overflow: hidden;
+    }
+
+    #pagefind-topnav-search .pagefind-ui__result-excerpt {
+        max-width: 100%;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+    }
+</style>
+
+</head>
+
+<body class="bilberry-hugo-theme">
+    
+
+    <nav id="site-navigation" aria-label="Main" data-pagefind-ignore class="permanentTopNav sticky">
+    <div class="container">
+        <ul class="topnav">
+            
+                
+                
+                    <li><a href="/page/about/">About</a></li>
+                
+            
+                
+                
+                    <li><a href="/books/">Books</a></li>
+                
+            
+                
+                
+                    <li><a href="/page/open-source-projects/">Open Source Projects</a></li>
+                
+            
+                
+                
+                    <li><a href="/page/papers/">Papers</a></li>
+                
+            
+                
+                
+                    <li><a href="/page/presentations/">Presentations</a></li>
+                
+            
+                
+                
+                    <li><a href="/page/press/">Press</a></li>
+                
+            
+        </ul>
+    </div>
+    
+    <div class="container search-container">
+        <div id="pagefind-topnav-search"></div>
+    </div>
+</nav>
+
+    <div data-pagefind-ignore>
+        <header>
+    <a id="back-to-top-button">
+        <i class="fas fa-angle-up"></i>
+    </a>
+
+    <div class="container">
+        <div class="logo">
+            <a href="/" class="logo">
+                
+                    <img src="/images/default.jpg" alt="">
+                
+
+                <span class="overlay"><i class="fa fa-home"></i></span>
+            </a>
+        </div>
+        <div class="titles">
+            <h3 class="title">
+                <a href="/">
+                    Lets Automate It
+                </a>
+            </h3>
+
+            
+                <span class="subtitle">from Josh Rickard</span>
+            
+        </div>
+        <div class="selectors">
+          
+          
+       </div>
+
+        
+    </div>
+</header>
+
+    </div>
+
+    
+    
+    <div class="main container" data-pagefind-body>
+        
+    <section class="book-page">
+        <h1>Books</h1>
+        <p>Explore illustrated stories by Violet and me, along with practical notebooks for organizing online accounts and coordinating cancer care.</p>
+
+        <div class="book-grid">
+            
+                <article class="book-card">
+                    <img src="/images/books/my-account-notebook-cover.jpg" alt="My Account Notebook front cover by Josh Rickard" loading="lazy">
+                    <div>
+                        <h2><a href="/books/my-account-notebook/">My Account Notebook</a></h2>
+                        <p>By Josh Rickard</p>
+                        <p>A large-print password organizer with simple online safety reminders, an account index, and help getting back into your accounts.</p>
+                        
+                            <p class="book-availability">Paperback and hardcover</p>
+                        
+                    </div>
+                </article>
+            
+                <article class="book-card">
+                    <img src="/images/books/cancer-care-notebook-cover.jpg" alt="The Cancer Care Notebook front cover by Josh Rickard" loading="lazy">
+                    <div>
+                        <h2><a href="/books/cancer-care-notebook/">The Cancer Care Notebook</a></h2>
+                        <p>By Josh Rickard</p>
+                        <p>A paper organizer for people coordinating cancer care, with space for appointments, medication lists, contacts, and follow-up.</p>
+                        
+                            <p class="book-availability">Paperback</p>
+                        
+                    </div>
+                </article>
+            
+                <article class="book-card">
+                    <img src="/images/books/the-fairy-of-the-forest-cover.jpg" alt="The Fairy of the Forest front cover by Violet Rickard" loading="lazy">
+                    <div>
+                        <h2><a href="/books/the-fairy-of-the-forest/">The Fairy of the Forest</a></h2>
+                        <p>By Violet Rickard</p>
+                        <p>When a chef captures the forest animals, their fairy guardian sets out to find four power stones and bring them home.</p>
+                        
+                            <p class="book-availability">Paperback</p>
+                        
+                    </div>
+                </article>
+            
+                <article class="book-card">
+                    <img src="/images/books/the-secret-of-saint-nick-cover.jpg" alt="The Secret of Saint Nick front cover by Josh Rickard" loading="lazy">
+                    <div>
+                        <h2><a href="/books/the-secret-of-saint-nick/">The Secret of Saint Nick</a></h2>
+                        <p>By Josh Rickard</p>
+                        <p>When Santa tumbles down Ivy’s chimney with a loud clack, one more rooftop stop puts his biggest secret at risk.</p>
+                        
+                            <p class="book-availability">Paperback</p>
+                        
+                    </div>
+                </article>
+            
+        </div>
+    </section>
+
+    </div>
+    
+
+    <div data-pagefind-ignore>
+        
+<footer>
+    <div class="container">
+
+        
+        <div class="recent-posts">
+            <strong>Latest posts</strong>
+            <ul>
+                
+                
+                    <li>
+                        <a href="https://letsautomate.it/article/from-apis-to-intents/">From APIs to Intents: The End of Procedural Machine Communication</a>
+                    </li>
+                
+                    <li>
+                        <a href="https://letsautomate.it/article/beyond-the-prompt-infrastructure-costs-of-scraping/">Beyond the Prompt: Infrastructure Costs of Scraping</a>
+                    </li>
+                
+                    <li>
+                        <a href="https://letsautomate.it/article/why-phishing-defense-needs-software-engineers/">Why Phishing Defense Needs Software Engineers</a>
+                    </li>
+                
+                    <li>
+                        <a href="https://letsautomate.it/article/open-season-domain-profiling/">Open Season: Domain Profiling</a>
+                    </li>
+                
+                    <li>
+                        <a href="https://letsautomate.it/article/detecting-phishing-with-microsoft-email-headers/">Detecting Phishing with Microsoft Email Headers</a>
+                    </li>
+                
+                    <li>
+                        <a href="https://letsautomate.it/article/open-season-czds/">Open Season: CZDS</a>
+                    </li>
+                
+                    <li>
+                        <a href="https://letsautomate.it/article/beyond-the-prompt-social-costs-of-generative-ai/">Beyond the Prompt: The Social Costs of Generative Artificial Intelligence</a>
+                    </li>
+                
+            </ul>
+        </div>
+        
+
+        
+        <div class="categories">
+            
+            <a href="https://letsautomate.it/categories/"><strong>Categories</strong></a>
+            
+
+            <ul>
+                
+                <li>
+                
+                    <a href="https://letsautomate.it/categories/swimlane/">Swimlane (25)</a>
+                
+                </li>
+                
+                <li>
+                
+                    <a href="https://letsautomate.it/categories/security/">Security (8)</a>
+                
+                </li>
+                
+                <li>
+                
+                    <a href="https://letsautomate.it/categories/powershell/">Powershell (7)</a>
+                
+                </li>
+                
+                <li>
+                
+                    <a href="https://letsautomate.it/categories/azure/">Azure (4)</a>
+                
+                </li>
+                
+                <li>
+                
+                    <a href="https://letsautomate.it/categories/automation/">Automation (3)</a>
+                
+                </li>
+                
+                <li>
+                
+                    <a href="https://letsautomate.it/categories/llm/">Llm (3)</a>
+                
+                </li>
+                
+                <li>
+                
+                    <a href="https://letsautomate.it/categories/phishing/">Phishing (2)</a>
+                
+                </li>
+                
+            </ul>
+        </div>
+        
+
+        <div class="right">
+            
+            <div class="external-profiles">
+                <strong>Social media</strong>
+                
+                <a href="https://x.com/MSAdministrator" target="_blank" rel=""><em class="fab fa-twitter"></em></a>
+                
+                <a href="https://github.com/MSAdministrator" target="_blank" rel=""><em class="fab fa-github"></em></a>
+                
+                <a href="https://www.linkedin.com/in/josh-rickard/" target="_blank" rel=""><em class="fab fa-linkedin"></em></a>
+                
+            </div>
+            
+
+            
+
+            
+        </div>
+    </div>
+</footer>
+
+
+<div class="credits">
+    <div class="container">
+        <div class="copyright">
+            <a href="https://github.com/MSAdministrator" target="_blank">
+                &copy;
+                
+                2026
+                
+                Josh Rickard
+            </a>
+            
+        </div>
+        <div class="author">
+            <a href="https://github.com/Lednerb/bilberry-hugo-theme"
+                target="_blank">Bilberry Hugo Theme</a>
+        </div>
+    </div>
+</div>
+
+    </div>
+
+    
+
+    
+
+    
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+
+
+    
+    
+
+
+
+
+
+
+
+    
+    <script src="https://letsautomate.it/theme.min.3454642adcde16f680ba0a2382ac782260442ad756337afd03fe0a95c62db201.js" integrity="sha256-NFRkKtzeFvaAugojgqx4ImBEKtdWM3r9A/4KlcYtsgE=" crossorigin="anonymous"></script>
+
+
+
+    
+
+
+
+    
+<script src="/pagefind/pagefind-ui.js"></script>
+<script>
+    window.addEventListener('DOMContentLoaded', (event) => {
+        
+        const searchContainer = document.getElementById('pagefind-search');
+        if (searchContainer) {
+            new PagefindUI({ 
+                element: "#pagefind-search", 
+                showSubResults: true,
+                showImages: false
+            });
+        }
+
+        
+        const topnavSearch = document.getElementById('pagefind-topnav-search');
+        if (topnavSearch) {
+            new PagefindUI({ 
+                element: "#pagefind-topnav-search", 
+                showSubResults: false,
+                showImages: false,
+                resetStyles: false
+            });
+        }
+    });
+</script>
+
+
+<script src="/js/book-events.js" defer></script>
+
+
+</body>
+
+</html>
